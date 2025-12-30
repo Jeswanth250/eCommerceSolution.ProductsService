@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SshConfigs">
+    <configs>
+      <sshConfig authType="PASSWORD" connectionConfig="{&quot;serverAliveInterval&quot;:300}" id="40f85ca2-8491-4e52-9331-4c66e0936543" customName="https://jeswanthdangeti1436@dev.azure.com/jeswanthdangeti1436/eCommerce/_git/eCommerce%20Products%20Microservice" nameFormat="CUSTOM" useOpenSSHConfig="true">
+        <option name="customName" value="https://jeswanthdangeti1436@dev.azure.com/jeswanthdangeti1436/eCommerce/_git/eCommerce%20Products%20Microservice" />
+      </sshConfig>
+    </configs>
+  </component>
+</project>
