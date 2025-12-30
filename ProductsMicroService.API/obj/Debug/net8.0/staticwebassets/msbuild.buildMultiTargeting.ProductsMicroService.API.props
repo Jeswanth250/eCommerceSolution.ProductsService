@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="../build/ProductsMicroService.API.props" />
-</Project>
